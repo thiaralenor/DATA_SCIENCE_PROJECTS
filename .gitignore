@@ -1,3 +1,5 @@
 .vscode
 
 fake-news-detector/src/__pycache__
+
+fake-news-detector/data/raw
